@@ -126,9 +126,8 @@ const initServer = async () => {
         app.listen(PORT, () => {
             console.log(`🚀 Servidor CRUD corriendo en http://localhost:${PORT}`);
             console.log('📍 Endpoints disponibles:');
-            console.log('   GET|POST|PUT|DELETE /productos');
-            console.log('   GET|POST|PUT|DELETE /clientes');
-            console.log('   GET|POST|PUT|DELETE /pedidos');
+            console.log('   GET|POST|PUT|DELETE /directores');
+            console.log('   GET|POST|PUT|DELETE /peliculas');
     });
     } catch (error) {
         console.error('No se pudo iniciar el server', error.message)
